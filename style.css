@@ -98,13 +98,12 @@ header {
     margin-bottom: 25px;
 }
 
-
 .profile {
     width: 240px;
     height: 240px;
-    border-radius: 25px;
+    border-radius: 50%;
     overflow: hidden;
-    box-shadow: 12px 12px 0 #dce6f5;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
     flex-shrink: 0;
 }
 
@@ -114,6 +113,7 @@ header {
     object-fit: cover;
     display: block;
 }
+
 
 }
 
