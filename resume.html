@@ -1,89 +1,125 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Resume</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume | Your Name</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <h1>My Resume</h1>
+    <nav class="navbar">
+        <h2 class="logo">My<span>Portfolio</span></h2>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="resume.html" class="active">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+        </div>
+    </nav>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="biodata.html">Bio-data</a>
-</nav>
+<main class="page">
+    <div class="page-title">
+        <p class="eyebrow">MY PROFILE</p>
+        <h1>My Resume</h1>
+        <p>My educational qualifications, skills and projects.</p>
+    </div>
 
-<div class="container">
+    <div class="resume-card">
 
-    <h2>Your Name</h2>
-    <p>Email: yourmail@gmail.com</p>
-    <p>Phone: 9876543210</p>
+        <h2>Your Name</h2>
+        <p class="muted">BCA Student | Aspiring Web Developer</p>
 
-    <hr>
+        <p><strong>Email:</strong> your.email@example.com</p>
+        <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
 
-    <h3>Career Objective</h3>
-    <p>To obtain a challenging position where I can
-    improve my knowledge and technical skills.</p>
+        <hr>
 
-    <h3>Educational Qualification</h3>
+        <h3>Career Objective</h3>
+        <p>
+            To obtain an opportunity where I can apply my knowledge,
+            improve my technical skills and gain practical experience
+            while contributing to the growth of the organisation.
+        </p>
 
-    <table>
-        <tr>
-            <th>Course</th>
-            <th>Institution</th>
-            <th>Year</th>
-        </tr>
-        <tr>
-            <td>BCA</td>
-            <td>Your College</td>
-            <td>2026</td>
-        </tr>
-        <tr>
-            <td>PUC</td>
-            <td>Your School</td>
-            <td>2023</td>
-        </tr>
-        <tr>
-            <td>SSLC</td>
-            <td>Your School</td>
-            <td>2021</td>
-        </tr>
-    </table>
+        <h3>Educational Qualification</h3>
 
-    <h3>Technical Skills</h3>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>Java</li>
-    </ul>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Course</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>BCA</td>
+                    <td>Your College Name</td>
+                    <td>2026</td>
+                </tr>
+                <tr>
+                    <td>PUC</td>
+                    <td>Your College Name</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>SSLC</td>
+                    <td>Your School Name</td>
+                    <td>2021</td>
+                </tr>
+            </table>
+        </div>
 
-    <h3>Projects</h3>
-    <p>Personal Resume Website using HTML and CSS.</p>
+        <h3>Technical Skills</h3>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>SQL</span>
+        </div>
 
-    <h3>Strengths</h3>
-    <ul>
-        <li>Hardworking</li>
-        <li>Quick Learner</li>
-        <li>Teamwork</li>
-    </ul>
+        <h3>Projects</h3>
 
-    <h3>Declaration</h3>
-    <p>I hereby declare that the above information
-    is true to the best of my knowledge.</p>
+        <h4>Personal Resume Website</h4>
+        <p>
+            Developed a personal resume website using HTML and CSS
+            to display my personal information, education and skills.
+        </p>
 
-    <button onclick="window.print()">Print Resume</button>
+        <h4>Student Registration Form</h4>
+        <p>
+            Developed a student registration form.
+            Add a description of the features and technologies
+            you actually used in your project.
+        </p>
 
-</div>
+        <h3>Strengths</h3>
+        <ul>
+            <li>Quick Learner</li>
+            <li>Hardworking</li>
+            <li>Teamwork</li>
+            <li>Positive Attitude</li>
+        </ul>
+
+        <h3>Declaration</h3>
+        <p>
+            I hereby declare that the information provided above
+            is true to the best of my knowledge.
+        </p>
+
+        <button class="btn no-print" onclick="window.print()">
+            Print / Save as PDF
+        </button>
+
+    </div>
+</main>
 
 <footer>
-    <p>Thank You</p>
+    <p>© <span id="year"></span> Your Name. All Rights Reserved.</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
